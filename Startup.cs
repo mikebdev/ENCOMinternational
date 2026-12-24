@@ -14,49 +14,54 @@ namespace EncomDashboardCore
 {
     public class Startup
     {
-        public Startup(IConfiguration configuration)
-        {
-            Configuration = configuration;
-        }
+    //    public Startup(IConfiguration configuration)
+    //    {
+    //        Configuration = configuration;
+    //    }
 
-        public IConfiguration Configuration { get; }
+    //    public IConfiguration Configuration { get; }
 
-        // This method gets called by the runtime. Use this method to add services to the container.
-        public void ConfigureServices(IServiceCollection services)
-        {
-            services.AddControllersWithViews();
+    //    // This method gets called by the runtime. Use this method to add services to the container.
+    //    public void ConfigureServices(IServiceCollection services)
+    //    {
+    //        services.AddControllersWithViews();
 
-            services.AddDbContext<EncomDashboardCoreDBcontext>(options => options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection")));
+    //        services.AddDbContext<EncomDashboardCoreDBcontext>(options => options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection")));
 
-            services.AddMvc();
+    //        // Add SQLite DbContext
+    //        //builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection"));
+            
 
 
-        }
+    //                    services.AddMvc();
 
-        // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
-        public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
-        {
-            if (env.IsDevelopment())
-            {
-                app.UseDeveloperExceptionPage();
-            }
-            else
-            {
-                app.UseExceptionHandler("/Home/Error");
-            }
 
-            app.UseStaticFiles();
+    //    }
 
-            app.UseRouting();
+    //    // This method gets called by the runtime. Use this method to configure the HTTP request pipeline.
+    //    public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+    //    {
+    //        if (env.IsDevelopment())
+    //        {
+    //            app.UseDeveloperExceptionPage();
+    //        }
+    //        else
+    //        {
+    //            app.UseExceptionHandler("/Home/Error");
+    //        }
 
-            app.UseAuthorization();
+    //        app.UseStaticFiles();
 
-            app.UseEndpoints(endpoints =>
-            {
-                endpoints.MapControllerRoute(
-                    name: "default",
-                    pattern: "{controller=Home}/{action=Index}/{id?}");
-            });
-        }
+    //        app.UseRouting();
+
+    //        app.UseAuthorization();
+
+    //        app.UseEndpoints(endpoints =>
+    //        {
+    //            endpoints.MapControllerRoute(
+    //                name: "default",
+    //                pattern: "{controller=Home}/{action=Index}/{id?}");
+    //        });
+    //    }
     }
 }

@@ -12,8 +12,18 @@
 <p>We will be loading up application statuses here.</p>
 
 
-<p><a asp-controller="Applications" asp-action="Create">Add Application to track</a></p>
+@* <p><a asp-controller="Applications" asp-action="Create">Add Application to track</a></p> *@
 
+<p><a asp-controller="Applications" asp-action="Create" class="btn btn-primary">Add Application to track</a></p>
+
+
+@* <a asp-controller="Home"
+   asp-action="Index"
+   class="btn btn-primary">
+    Click Me
+</a> *@
+
+<p><a asp-controller="Applications" asp-action="Index">.</a></p>
 
 
 <p>STATUS LIST:</p>
@@ -21,6 +31,19 @@
 <p>
     @*<a asp-action="Create">Create New</a>*@
 </p>
+
+@* <button type="button" class="btn btn-primary">Primary</button>
+<button type="button" class="btn btn-secondary">Secondary</button>
+<button type="button" class="btn btn-success">Success</button>
+<button type="button" class="btn btn-danger">Danger</button>
+<button type="button" class="btn btn-warning">Warning</button>
+<button type="button" class="btn btn-info">Info</button>
+<button type="button" class="btn btn-light">Light</button>
+<button type="button" class="btn btn-dark">Dark</button>
+
+<button type="button" class="btn btn-link">Link</button> *@
+
+
 
 
 <p>Application Count: @ViewBag.ApplicationCount</p>

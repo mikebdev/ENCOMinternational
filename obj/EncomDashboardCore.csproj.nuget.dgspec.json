@@ -53,10 +53,6 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "dependencies": {
-            "Microsoft.AspNetCore.Mvc.Core": {
-              "target": "Package",
-              "version": "[2.3.15, )"
-            },
             "Microsoft.EntityFrameworkCore.SqlServer": {
               "target": "Package",
               "version": "[11.0.1, )"

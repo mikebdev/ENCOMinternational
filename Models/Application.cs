@@ -13,6 +13,7 @@ namespace EncomDashboardCore.Models
 
         [Required]
         [Key]
+        [DatabaseGenerated(DatabaseGeneratedOption.Identity)]
         public int AppID { get; set; }
 
         [Required]
@@ -26,7 +27,11 @@ namespace EncomDashboardCore.Models
         [StringLength(50, ErrorMessage = "{0} length must be between {2} and {1}.", MinimumLength = 1)]
         public string AppName { get; set; }
 
-        [Required]
+        [Required(ErrorMessage = "URL is required.")]
+        [RegularExpression(
+        @"^https?:\/\/(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,}(?::\d{1,5})?(?:\/[^\s]*)?$",
+        ErrorMessage = "Please enter a valid fully qualified URL (including http:// or https://)."
+    )]
         [Display(Name = "URL/Location")] //Website URL or App location
         [StringLength(100, ErrorMessage = "{0} length must be between {2} and {1}.", MinimumLength = 1)]
         public string AppLocation { get; set; }

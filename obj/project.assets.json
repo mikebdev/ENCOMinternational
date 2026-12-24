@@ -596,22 +596,6 @@
           }
         }
       },
-      "Microsoft.AspNetCore.Mvc.Core/2.3.15": {
-        "type": "package",
-        "dependencies": {
-          "Microsoft.Extensions.DependencyModel": "8.0.2"
-        },
-        "compile": {
-          "lib/netstandard2.0/_._": {
-            "related": ".xml"
-          }
-        },
-        "runtime": {
-          "lib/netstandard2.0/_._": {
-            "related": ".xml"
-          }
-        }
-      },
       "Microsoft.AspNetCore.Razor.Language/6.0.24": {
         "type": "package",
         "compile": {
@@ -3192,19 +3176,6 @@
         "lib/netstandard1.0/zh-Hant/Humanizer.resources.dll",
         "lib/netstandard2.0/zh-Hant/Humanizer.resources.dll",
         "logo.png"
-      ]
-    },
-    "Microsoft.AspNetCore.Mvc.Core/2.3.15": {
-      "sha512": "SH6wYZ9PvgKz82hcY24d0pcAjCuLsieg7h1Yy4OEdV+pl7v8OXXx0zx7i98D/HNGP9lhqKWVgI7vpV/cVSaW0w==",
-      "type": "package",
-      "path": "microsoft.aspnetcore.mvc.core/2.3.15",
-      "files": [
-        ".nupkg.metadata",
-        ".signature.p7s",
-        "lib/netstandard2.0/Microsoft.AspNetCore.Mvc.Core.dll",
-        "lib/netstandard2.0/Microsoft.AspNetCore.Mvc.Core.xml",
-        "microsoft.aspnetcore.mvc.core.2.3.15.nupkg.sha512",
-        "microsoft.aspnetcore.mvc.core.nuspec"
       ]
     },
     "Microsoft.AspNetCore.Razor.Language/6.0.24": {
@@ -6244,7 +6215,6 @@
   },
   "projectFileDependencyGroups": {
     "net11.0": [
-      "Microsoft.AspNetCore.Mvc.Core >= 2.3.15",
       "Microsoft.EntityFrameworkCore.SqlServer >= 11.0.1",
       "Microsoft.EntityFrameworkCore.Sqlite >= 11.0.1",
       "Microsoft.EntityFrameworkCore.Tools >= 11.0.1",
@@ -6306,10 +6276,6 @@
         "framework": "net11.0",
         "targetAlias": "net11.0",
         "dependencies": {
-          "Microsoft.AspNetCore.Mvc.Core": {
-            "target": "Package",
-            "version": "[2.3.15, )"
-          },
           "Microsoft.EntityFrameworkCore.SqlServer": {
             "target": "Package",
             "version": "[11.0.1, )"
@@ -6801,17 +6767,5 @@
         }
       }
     }
-  },
-  "logs": [
-    {
-      "code": "NU1510",
-      "level": "Warning",
-      "warningLevel": 1,
-      "message": "PackageReference Microsoft.AspNetCore.Mvc.Core will not be pruned. This package is automatically available and does not need to be referenced explicitly. Remove the PackageReference item.",
-      "libraryId": "Microsoft.AspNetCore.Mvc.Core",
-      "targetGraphs": [
-        "net11.0"
-      ]
-    }
-  ]
+  }
 }
