@@ -22,7 +22,7 @@ namespace EncomDashboardCore.Controllers
             _context = context;
         }
 
-        // GET: Applications
+        // GET: Applications _ should move this to admin dashboard. Right now, there are edit and delete buttons on the dashboard, which is not ideal.
         public async Task<IActionResult> Index()
         {
             return View(await _context.Applications.ToListAsync());
